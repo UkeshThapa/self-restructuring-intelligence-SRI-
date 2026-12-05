@@ -1,0 +1,1 @@
+# self-restructuring-intelligence-SRI-
